@@ -1,0 +1,36 @@
+<section class="branding band" aria-labelledby="branding-title">
+  <div class="wrap branding__row">
+    <div class="branding__copy">
+    <p class="eyebrow">Your ball. Your brand.</p>
+    <h2 class="h2" id="branding-title">Make every shot yours.</h2>
+    <blockquote class="branding__quote">
+      <p>“Outstanding quality, sharp branding and a refreshingly simple buying process.
+      Range Balls Direct made everything easy from start to finish—we couldn’t be happier
+      with the result.”</p>
+      <footer>David Parkin · COPA Group</footer>
+    </blockquote>
+    </div>
+    <div class="branding__grid">
+      <figure><img src="/copa-range-ball-yellow.png" alt="Neon-yellow range ball with twin black stripes, RANGE lettering and the COPA logo" width="1024" height="1024" loading="lazy" /><figcaption>COPA Group</figcaption></figure>
+      <figure><img src="/triton-projects-range-ball-tilted-v2.png" alt="White range ball with twin black stripes, RANGE lettering and the Triton Projects logo" width="1024" height="1024" loading="lazy" /><figcaption>Triton Projects</figcaption></figure>
+    </div>
+  </div>
+</section>
+<style>
+  .branding { background: var(--ink); color: #fff; padding-block: 34px; }
+  .branding__row { display: flex; align-items: center; justify-content: space-between; gap: 36px; }
+  .branding__copy { max-width: 350px; }
+  .branding .eyebrow { color: var(--pop); }
+  .branding .h2 { color: #fff; font-size: 30px; }
+  .branding__quote { margin: 0; }
+  .branding__quote p { font-size: 18px; line-height: 1.55; color: rgba(255,255,255,.9); margin: 0 0 16px; }
+  .branding__quote footer { font-size: 13px; color: rgba(255,255,255,.6); }
+  .branding__grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; width: min(100%, 520px); }
+  figure { margin: 0; min-width: 0; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption { text-align: center; font-size: 14px; font-weight: 600; padding: 8px; }
+  @media(max-width: 700px) {
+    .branding__row { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .branding__grid { align-self: center; gap: 12px; }
+  }
+</style>

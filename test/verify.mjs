@@ -101,17 +101,17 @@ for (const [w, h, tag] of [[1280, 900, 'desktop'], [375, 812, 'mobile']]) {
   const hero = await cols('#main');
   const enq = await cols('.enquiry__grid');
   const qcRow = await page.$eval('.card--feature', el => getComputedStyle(el).gridRowStart);
-  const proc = await cols('.process__grid');
+  const proc = await cols('.buying__grid');
   const rowCols = await cols('.row');
 
   if (tag === 'mobile') {
     ok(hero === 1, `mobile: hero collapses to 1 col (got ${hero})`);
     ok(enq === 1, `mobile: enquiry section collapses to 1 col (got ${enq})`);
     ok(qcRow === 'auto', `mobile: qc feature card grid-row reset to auto (got ${qcRow})`);
-    ok(proc === 2, `mobile: process row is 2 col (got ${proc})`);
+    ok(proc === 1, `mobile: buying cards are 1 col (got ${proc})`);
     ok(rowCols === 3, `mobile: range rows are 3 col (got ${rowCols})`);
     const descVisible = await page.$eval('.row__blurb', el => getComputedStyle(el).display);
-    ok(descVisible === 'none', `mobile: range row description hidden (got ${descVisible})`);
+    ok(descVisible !== 'none', `mobile: range row description remains visible (got ${descVisible})`);
     // hovered range row must not overflow
     await page.hover('.row');
     await page.waitForTimeout(300);
@@ -125,7 +125,7 @@ for (const [w, h, tag] of [[1280, 900, 'desktop'], [375, 812, 'mobile']]) {
     ok(small.length === 0, `mobile: all tap targets >= 32px tall ${JSON.stringify(small)}`);
   } else {
     ok(hero === 2, `desktop: hero is 2 col (got ${hero})`);
-    ok(proc === 5, `desktop: process row is 5 col (got ${proc})`);
+    ok(proc === 2, `desktop: buying cards are 2 col (got ${proc})`);
     ok(rowCols === 4, `desktop: range rows are 4 col (got ${rowCols})`);
     ok(qcRow === '1', `desktop: qc feature card spans rows (got ${qcRow})`);
   }
@@ -246,7 +246,7 @@ for (const w of [1920, 1440]) {
   await page.goto(URL, { waitUntil: 'load' });
 
   const bands = await page.evaluate(() =>
-    ['.masthead', '#delivery', '#range', 'footer'].map(sel => {
+    ['.masthead', '#delivery', '#range', 'footer.foot'].map(sel => {
       const el = document.querySelector(sel);
       const r = el.getBoundingClientRect();
       return { sel, left: Math.round(r.left), right: Math.round(r.right) };

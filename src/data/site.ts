@@ -1,11 +1,10 @@
 export const site = {
   name: 'RangeBallsDirect',
-  chineseNameParts: ['高尔夫练习球', '直供'] as const,
   /** Rendered as two-tone: `RangeBalls` in white, `Direct` in the accent. */
   nameParts: ['RangeBalls', 'Direct'] as const,
-  tagline: 'Range balls sourced direct. Inspected in person, delivered across Europe.',
+  tagline: 'Highest quality range balls. Customised for you. Easy to buy.',
   description:
-    'We vet golf ball factories in mainland China in person, then import and deliver range balls to driving ranges and golf courses across Europe.',
+    'Highest quality, customisable range balls sourced from the best factories. Fast, simple ordering, 0% interest and delivery across Europe.',
   email: 'carl@rangeballsdirect.com',
   /** Prefills the subject line of the enquiry mailto. */
   enquirySubject: 'Range ball enquiry',
@@ -29,18 +28,13 @@ export const nav = [
 ] as const;
 
 export const hero = {
-  headline: ['Our Range Balls,', 'Our Networks'] as const,
-  body: "We have built relationships with multiple golf ball manufacturing plants, giving us reliable access to quality driving range balls, competitive pricing and consistent supply for our customers.",
+  headline: ['Highest quality.', 'Zero fuss.'] as const,
+  body: 'Range balls from the best factories, customised for your range. Easy to order. Delivered direct.',
+  benefits: ['Fast, simple ordering', '0% interest', 'No unnecessary payment terms'],
   stats: [
-    {
-      figure: 'The start',
-      note: "Before it's a ball, before it's a slug, it's chemistry.",
-      coreFormula: '(C₄H₆)ₙ, C₆H₆O₄Zn, ZnO and C₁₈H₂₂O₂',
-      coverMaterials: 'E/MAA–Zn/Na, TiO₂, BaSO₄ and HALS',
-      accent: true,
-    },
-    { figure: 'Production', note: 'From raw materials to finished ball, quality checks at key stages keep the production run on spec.', coreFormula: null, coverMaterials: null },
-    { figure: 'Delivery & Shipping', note: 'From ball plant to port, port to port, then delivered direct to your range.', coreFormula: null, coverMaterials: null },
+    { figure: 'Highest quality', note: 'DuPont-developed SURLYN™ covers for durability. More hits. Longer life. Certified test certificates available.', accent: true },
+    { figure: 'Your ball. Your brand.', note: 'Customisable range balls that put your name on every shot.', accent: false },
+    { figure: 'Easy to buy', note: 'Ball spec ordering, shipping and delivery.', accent: false },
   ],
 };
 
@@ -50,16 +44,16 @@ export const countries = [
 ];
 
 export const buying = {
-  heading: 'Your range, your ball partner',
-  strapline: 'We take your business to the ball plant.',
+  heading: 'Your balls. Your way. No fuss.',
+  strapline: 'Fast, simple ordering. 0% interest. No unnecessary payment terms.',
   options: [
     {
-      title: 'A ball procurement plan',
-      note: 'We can create a tailor-made plan for ball procurement and replenishment over time, with branding and delivery timing built around how your range operates.',
+      title: 'Get your order moving',
+      note: 'Choose your ball, add your branding and tell us how many you need. We make ordering quick and straightforward.',
     },
     {
-      title: 'Payment & terms',
-      note: 'Payment options can be discussed as part of the proposal. Any arrangement depends on agreed terms.',
+      title: 'Simple buying. 0% interest.',
+      note: 'No unnecessary payment terms or complicated ordering. Clear pricing, a named contact and delivery handled from factory to range.',
     },
   ],
 };
