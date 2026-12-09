@@ -13,10 +13,20 @@
     <article class="card card--feature">
       <p class="card__eyebrow card__eyebrow--accent">01 — Quality control</p>
       <h3 class="card__title">The best factories.<br />The highest quality.</h3>
-      <p class="card__subhead">SURLYN™ covers. Built for more hits.</p>
+      <figure class="card__testing">
+        <img src="/core-compression-quality-check.jpg" alt="A moulded rubber golf-ball core positioned between the plates of a compression-testing machine" width="1200" height="1600" loading="lazy" decoding="async" />
+      </figure>
+      <h4 class="card__subhead">Quality starts at the core.</h4>
       <p class="card__body">
-        Our SURLYN™ covers use the recognised golf-ball material originally developed by DuPont
-        and now supplied by Dow. Trusted in golf-ball construction for over 60 years, it offers
+        Before the cover is moulded, rubber cores undergo compression checks as part of the
+        production quality-control process — helping maintain consistent quality from the inside out.
+      </p>
+      <h4 class="card__subhead">SURLYN™ covers. Built for more hits.</h4>
+      <figure class="card__material" id="surlyn-material">
+        <img src="/surlyn-cover-material-pellets.jpeg" alt="SURLYN™ resin pellets used in golf-ball cover production" loading="lazy" decoding="async" />
+      </figure>
+      <p class="card__body">
+        Our SURLYN™ covers use the recognised golf-ball material supplied by Dow. Trusted in golf-ball construction for over 60 years, it offers
         excellent resistance to cuts and scuffs.
       </p>
       <p class="card__body">
@@ -117,6 +127,31 @@
   }
 
   .card__title--sm { font-size: 25px; letter-spacing: -0.02em; line-height: 1.08; margin-bottom: 12px; }
+
+  .card__testing { margin: 8px 0 24px; }
+  .card__testing img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  .card__material {
+    margin: 0 0 24px;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+    position: relative;
+  }
+  .card__material img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 70%;
+    transform: scale(1.8);
+    transform-origin: center 70%;
+  }
 
   .card__subhead {
     font-size: 20px;
