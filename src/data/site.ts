@@ -32,7 +32,7 @@ export const hero = {
   body: 'Range balls from the best factories, customised for your range. Easy to order. Delivered direct.',
   benefits: ['Fast, simple ordering', '0% interest', 'No unnecessary payment terms'],
   stats: [
-    { figure: 'Highest quality', note: 'DuPont-developed SURLYN™ covers for durability. More hits. Longer life. Certified test certificates available.', accent: true },
+    { figure: 'Highest quality', note: 'SURLYN™ covers from Dow for durability. More hits. Longer life. Certified test certificates available.', accent: true },
     { figure: 'Your ball. Your brand.', note: 'Customisable range balls that put your name on every shot.', accent: false },
     { figure: 'Easy to buy', note: 'Ball spec ordering, shipping and delivery.', accent: false },
   ],
